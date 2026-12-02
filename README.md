@@ -37,10 +37,9 @@
 
 ## 3. Video Demo
 
-- **Link video demo nghiệm thu:** _(Đang cập nhật sau khi hoàn thiện kiểm thử cuối Tuần 2)_
+- Link video demo: https://youtu.be/O_Rxl9NTRCg
 
 ---
-
 ## 4. Chức năng hệ thống
 
 ### Chức năng hiện có:
@@ -61,6 +60,8 @@
 
 - File test case: https://docs.google.com/spreadsheets/d/1TjxjPc3fDuEKGZbD5TwTIdteOx1nKgsdwFgd8YFjZPk/edit?gid=667579612#gid=667579612
 - File phân công: https://docs.google.com/spreadsheets/d/1MAUILcxiuwA5_wpdFKRwJm3Av1hW3_hBupYTqvFZI5o/edit?usp=sharing
+---
+
 ## 6. Kiến trúc hệ thống & Giao thức
 
 ### 6.1. Mô hình tổng thể
